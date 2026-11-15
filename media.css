@@ -168,3 +168,13 @@
         font-size: 200%;
     }
 }
+
+
+
+
+@media (max-width: 940px) {
+
+    .menu{
+        display: none;
+    }
+}
